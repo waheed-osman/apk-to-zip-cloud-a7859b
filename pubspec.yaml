@@ -1,0 +1,39 @@
+name: apk_to_zip_cloud
+description: محلّل APK السحابي — يستخرج الميزات الحقيقية والألوان والأذونات ويولّد PROMPT.txt تفصيلي جاهز للنسخ في قسم «من فكرة» بالمصنع.
+publish_to: "none"
+version: 2.1.0+9
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  archive: ^3.6.1
+  file_picker: ^10.1.0
+  flutter_foreground_task: 9.0.0
+  http: ^1.5.0
+  path_provider: ^2.1.5
+  share_plus: ^11.0.0
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/factory/
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#0F2027"
+  adaptive_icon_foreground: "assets/icon/app_icon_fg.png"
+  min_sdk_android: 21
